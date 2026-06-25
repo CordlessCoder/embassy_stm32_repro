@@ -1,0 +1,14 @@
+[package]
+name = "embassy_stm32_repro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+embassy-executor = { version = "0.10.0", features = ["defmt"] }
+embassy-time = { version = "0.5.1", features = ["defmt"] }
+embassy-stm32 = { version = "0.6.0", features = ["stm32u575zi", "memory-x", "time-driver-any", "executor-thread", "time", "defmt"] }
+defmt-rtt = "1.2.0"
+panic-probe = { version = "1.0.0", features = ["defmt", "print-rtt"] }
+cortex-m-rt = "0.7.5"
+cortex-m = { version = "0.7.7", features = ["critical-section-single-core", "inline-asm", "linker-plugin-lto"] }
+defmt = "1.1.0"
